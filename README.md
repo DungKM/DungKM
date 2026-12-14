@@ -8,8 +8,8 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/bernard-hoang/"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://bernard-dev.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-18181B?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://bernardhad.vercel.app/"><img src="https://img.shields.io/badge/SERVICES-7C3AED?style=for-the-badge&logo=rocket&logoColor=white"/></a>
+<a href="https://bernardhad.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-18181B?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://bernard-dev.vercel.app/"><img src="https://img.shields.io/badge/SERVICES-7C3AED?style=for-the-badge&logo=rocket&logoColor=white"/></a>
 
 <br/><br/>
 
@@ -30,8 +30,8 @@ I'm **Bernard Hoang**, a Full-Stack Developer from Vietnam, passionate about tec
 
 | Platform | Explore |
 | :--- | :--- |
-| 🌍 **Portfolio** | [bernard-dev.vercel.app](https://bernard-dev.vercel.app/) |
-| 🚀 **Development Services** | [bernardhad.vercel.app](https://bernardhad.vercel.app/) |
+| 🌍 **Portfolio** | [bernard-dev.vercel.app](https://bernardhad.vercel.app/) |
+| 🚀 **Development Services** | [bernardhad.vercel.app](https://bernard-dev.vercel.app/) |
 | 💼 **LinkedIn** | [Bernard Hoang](https://www.linkedin.com/in/bernard-hoang/) |
 
 ---

@@ -30,8 +30,8 @@ I'm **Bernard Hoang**, a Full-Stack Developer from Vietnam, passionate about tec
 
 | Platform | Explore |
 | :--- | :--- |
-| 🌍 **Portfolio** | [bernard-dev.vercel.app](https://bernardhad.vercel.app/) |
-| 🚀 **Development Services** | [bernardhad.vercel.app](https://bernard-dev.vercel.app/) |
+| 🌍 **Portfolio** | [bernardhad.vercel.app](https://bernard-dev.vercel.app/) |
+| 🚀 **Development Services** | [bernard-dev.vercel.app](https://bernardhad.vercel.app/) |
 | 💼 **LinkedIn** | [Bernard Hoang](https://www.linkedin.com/in/bernard-hoang/) |
 
 ---
